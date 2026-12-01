@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morena Bravo Rozas</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpeg" alt="Morena Bravo Rozas" class="foto-perfil" />
+      <h1>Morena Bravo Rozas</h1>
+      
+    </header>
+
+    
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          ¡Hola! Soy Morena y tengo 18 años. Si me buscan fuera de casa, <br>seguro estoy bailando o en cerámica tratando de crear algo nuevo; <br>son las dos cosas que más disfruto hacer.
+        <p>
+          Con la mente puesta en empezar Medicina el año que viene, <br>les dejo un poco de mi mundo: música y películas favoritas, y, <br>siguiendo la página, un vistazo a mis diferentes etapas.
+        </p>
+        
+      </div>
+      <img src="recursos/fotos/historia1.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+      <br>
+    
+      <hr>
+    
+    <br>
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ul>
+        <li>Tate Mcrae </li>
+        <li>Quevedo</li>
+        <li>Tini</li>
+        <li>Las Pastillas del Abuelo </li>
+      </ul>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Friends</li>
+        <li>Grey's Anatomy</li>
+        <li>Game of Thrones </li>
+        <li>Prision Break</li>
+      </ol>
+    </section>
+ <br>
+    
+      <hr>
+    
+    <br>
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/estudiante01.mp4" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <br>
+    
+      <hr>
+    
+    <br>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'cicloBasico')">Ciclo básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'cicloSuperior')">Ciclo superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín 🖍️</h3>
+    <p>Un recuerdo muy lindo es el que se ve en esta foto, cuando actué de dama antigua en uno de los primeros acto de mi etapa escolar.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin01.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria 🎒</h3>
+    <p>Esta foto refleja uno de los recuerdos más importantes que es cuando empece la primaria.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria01.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido ciclo basico -->
+  <div id="cicloBasico" class="tab-content">
+    <h3>Etapa: Ciclo básico 📚</h3>
+    <p>Cerrando el ciclo básico con diploma en mano y un montón de momentos que quedaron guardados.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclobasico01.jpeg" alt="Foto ciclo basico">
+    </div>
+  </div>
+
+  <!-- Contenido ciclo Superior -->
+  <div id="cicloSuperior" class="tab-content">
+    <h3>Etapa: Ciclo superior 👩🏻‍🎓</h3>
+    <p>Uno de los primeros recuerdos de este año cuando comenzó nuestra promo.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclosuperior01.jpeg" alt="Foto ciclo superior">
+    </div>
+  </div>
+</section>
+
+  <br>
+    
+      <hr>
+    
+    <br>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que trabajar en equipo y escuchar a los demás hace que todo sea más fácil y divertido.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten cada momento y no se preocupen tanto por los errores; son parte del aprendizaje.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Los mates en el recreo y las charlas con mis amigos después de clase.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo nos vemos en 10  años?</button>
+        <div class="acordeon-contenido">
+          <p> En 10 años me veo recibida y haciendo al residencia de medicina.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Sí, estoy satisfecha con la escuela durante los 6 años pude aprender muchas cosas.</p>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">↞ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

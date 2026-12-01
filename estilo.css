@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Delius&family=Irish+Grover&family=Luckiest+Guy&display=swap');
+
+
+body {
+    margin: 0;
+    font-family: "Delius", system-ui;
+    background: linear-gradient(to bottom right,rgb(245, 60, 97),rgb(126, 12, 29));
+    color: #333;
+    font-family: 'Courier New', cursive;
+  }
+  
+  .contenedor {
+    min-width: 500px;
+    width: 80%;
+    margin: 60px auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+    animation: fadeUpZoom 1s ease;
+  }
+  
+  /* --- PERFIL --- */
+    header {
+    font-family: "courier new", cursive;
+    position: relative;
+    height: 350px;
+    background-image: url('recursos/fotos/fondo_portada1.jpg');
+    border-radius:10px 10px 0 0;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: background-position 0.1s;
+  }
+  .perfil {
+    text-align: center;
+    margin-bottom: 30px;
+      
+  }
+  .perfil h1{
+    font-size:3em;
+    color: #fff;
+    text-shadow:2px 1px rgb(92, 1, 24);
+  }
+  
+  .foto-perfil {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    margin-bottom: 5px;
+    margin-top: 40px;
+  }
+
+  hr{
+  border: none;              
+  height: 3px;               
+  background-color:rgb(92, 1, 24); 
+  border-radius: 5px;        
+  margin: 25px 0;
+  }
+  
+  /* --- HISTORIA --- */
+  .historia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    font-size: 24px;
+  }
+  
+  .texto {
+    flex: 1;
+    text-align: justify;  
+    font-family: 'Courier New', cursive;  
+  }
+  
+  .imagen-lateral {
+    width: 300px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
+  }
+  
+  /* --- LISTADO --- */
+  .intereses {
+    margin-bottom: 40px;
+  }
+  
+  .intereses h2 {
+    color: rgb(92, 1, 24);
+    text-decoration: underline;
+    font-size: 28px;
+  }
+  
+  .intereses ul {
+    list-style: "🎶 ";
+    padding-left: 20px;
+    font-size: 22px;
+  }
+
+  .intereses ol{
+    list-style: "🎬 ";
+    padding-left: 20px;
+    font-size: 22px;
+  }
+  
+  /* --- PODCAST --- */
+  .podcast {
+    text-decoration: underline;
+    text-align: center;
+    color: rgb(92, 1, 24);
+    margin-bottom: 40px;
+    font-size: 23px;
+  }
+  
+  .podcast audio {
+    width: 100%;
+    max-width: 400px;
+  }
+
+.galeria-etapa img{
+  display: block;
+  width: 400px;         
+  height: 400px;        
+  object-fit: cover;    
+  object-position: center; 
+  margin: 40px auto;     
+  border-radius: 0px;
+}
+  
+  /* --- BOTÓN VOLVER --- */
+  .volver {
+    font-family: 'Courier New', cursive;
+    display: inline-block;
+    background-color:  rgb(92, 1, 24);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+  
+  .volver:hover {
+    background:  #720749;
+  }
+  
+  /* --- ANIMACIONES --- */
+  @keyframes fadeUpZoom {
+    from {
+      opacity: 0;
+      transform: scale(0.9) translateY(50px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+  
+  /* --- RESPONSIVE --- */
+  @media (max-width: 700px) {
+    .historia {
+      flex-direction: column;
+    }
+    .imagen-lateral {
+      width: 100%;
+    }
+  }
+  
+
+
+
+
+
+/* --- ACORDEÓN --- */
+.preguntas {
+  font-family: 'Courier New', cursive;
+  text-decoration: underline;
+  margin-top: 40px;
+  }
+  
+  .preguntas h2 {
+    color: rgb(92, 1, 24);
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 50px;
+  }
+  
+  .acordeon {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 22px;
+  }
+  
+  .acordeon-btn {
+    width: 100%;
+    background: rgb(92, 1, 24);
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    border: none;
+    outline: none;
+    text-align: left;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+    font-size: 24px;
+  }
+  
+  .acordeon-btn:hover {
+    background: #720749 ;
+  }
+  
+  .acordeon-contenido {
+    background: #eb8ea2;
+    color: white;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 10px;
+    padding: 0 15px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+  }
+  
+  .acordeon-contenido p {
+    margin: 15px 0;
+  }
+  
+  /* Cuando se abre */
+  .acordeon-contenido.activo {
+    padding: 15px;
+    max-height: 200px;
+  }
+  
+  /* Contenedor general de las pestañas */
+.trayectoria-tabs {
+  margin: 2rem auto;
+  max-width: 800px;
+}
+
+/* Barra de botones */
+.tab-buttons {
+  display: flex;
+  border-bottom: 2px solid #ccc;
+  gap: 5px;
+}
+
+.tab-btn {
+  background-color: #f1f1f1;
+  color: rgb(92, 1, 24);
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px 8px 0 0;
+  transition: background-color 0.3s ease;
+  font-size: 24px;
+}
+
+.tab-btn:hover {
+  background-color: #ddd;
+}
+
+.tab-btn.active {
+  background-color: rgb(92, 1, 24); /* Cambia este color por el principal de tu anuario */
+  color: #fff;
+}
+
+/* Paneles de contenido */
+.tab-content {
+  display: none;
+  padding: 20px;
+  border: 7px solid rgb(92, 1, 24);
+  border-radius: 0 0 8px 8px;
+  animation: fadeIn 0.4s;
+  font-size: 22px;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
