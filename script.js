@@ -61,3 +61,30 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById(nombreEtapa).classList.add('active');
     evento.currentTarget.classList.add('active');
   }
+    // --- CARRUSEL CON EFECTO FADE ---
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+const totalSlides = slides.length;
+
+function showSlide(index) {
+  slides.forEach((slide, i) => {
+    slide.classList.remove('active');
+    if (i === index) slide.classList.add('active');
+  });
+}
+
+document.querySelector('.next').addEventListener('click', () => {
+  currentSlide = (currentSlide + 1) % totalSlides;
+  showSlide(currentSlide);
+});
+
+document.querySelector('.prev').addEventListener('click', () => {
+  currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+  showSlide(currentSlide);
+});
+
+// Cambio automático cada 5 segundos
+setInterval(() => {
+  currentSlide = (currentSlide + 1) % totalSlides;
+  showSlide(currentSlide);
+}, 5000);
